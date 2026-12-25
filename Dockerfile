@@ -40,9 +40,9 @@ ARG BUILT_AT=unknown
 ENV GIT_SHA=$GIT_SHA \
     BUILT_AT=$BUILT_AT
 
-LABEL org.opencontainers.image.title="dota-winprob" \
+LABEL org.opencontainers.image.title="Minute Ten" \
       org.opencontainers.image.description="Сервис предсказания вероятности победы команды в матче Dota 2" \
-      org.opencontainers.image.source="https://github.com/paulhowever/mlops_ai28_mip" \
+      org.opencontainers.image.source="https://github.com/paulhowever/minute-ten-inference" \
       org.opencontainers.image.revision=$GIT_SHA \
       org.opencontainers.image.created=$BUILT_AT
 
